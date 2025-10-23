@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python replacer_gui.py:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
